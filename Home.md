@@ -2,9 +2,6 @@ Welcome to the jlearn wiki!
 
 https://git-scm.com/book/en/v2
 
-[git book](https://git-scm.com/book/en/v2)
-
-
 Jenkins
 
 [jenkins](https://jenkins.io/doc/)
